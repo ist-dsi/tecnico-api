@@ -13,8 +13,8 @@ public enum SpaceType {
     CAMPUS(SpaceUtils::isCampus),
     BUILDING(SpaceUtils::isBuilding),
     FLOOR(SpaceUtils::isFloor),
-    ROOM(SpaceUtils::isRoomSubdivision),
-    ROOM_SUBDIVISION(SpaceUtils::isRoom);
+    ROOM(SpaceUtils::isRoom),
+    ROOM_SUBDIVISION(SpaceUtils::isRoomSubdivision);
 
     private final Predicate<Space> isOfType;
 
